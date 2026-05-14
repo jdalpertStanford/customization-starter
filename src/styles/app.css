@@ -1,0 +1,168 @@
+* { box-sizing: border-box; }
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  margin: 0;
+  background: #f7f7fa;
+  color: #222;
+}
+
+.app {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 3rem;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.brand {
+  background: none;
+  border: none;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #2a4;
+  cursor: pointer;
+  padding: 0;
+}
+
+h1 { margin: 0 0 1rem; font-size: 1.75rem; }
+h2 { margin: 1.5rem 0 0.5rem; font-size: 1.1rem; }
+
+.muted { color: #888; }
+
+button {
+  font: inherit;
+  padding: 0.5rem 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: white;
+  cursor: pointer;
+}
+
+button.primary {
+  background: #2a4;
+  color: white;
+  border-color: #2a4;
+}
+
+button.primary:disabled {
+  background: #bbb;
+  border-color: #bbb;
+  cursor: not-allowed;
+}
+
+button.link {
+  border: none;
+  background: none;
+  color: #2a4;
+  padding: 0;
+  margin-bottom: 1rem;
+  cursor: pointer;
+}
+
+input {
+  font: inherit;
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+ul { list-style: none; padding: 0; margin: 0; }
+
+.deck-list { display: flex; flex-direction: column; gap: 0.5rem; }
+
+.deck-card {
+  display: flex;
+  background: white;
+  border: 1px solid #e0e0e6;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.deck-open {
+  flex: 1;
+  text-align: left;
+  background: white;
+  border: none;
+  padding: 0.75rem 1rem;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  border-radius: 0;
+}
+
+.deck-open small { color: #888; }
+
+.deck-remove, .card-remove {
+  border: none;
+  background: none;
+  color: #c33;
+  font-size: 1.25rem;
+  padding: 0 1rem;
+  cursor: pointer;
+}
+
+.deck-actions { margin: 1rem 0; }
+
+.card-list { display: flex; flex-direction: column; gap: 0.25rem; }
+
+.card-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: white;
+  border: 1px solid #e0e0e6;
+  border-radius: 6px;
+  padding: 0.5rem 0.75rem;
+}
+
+.card-front { font-weight: 600; flex: 1; }
+.card-back { flex: 1; color: #555; }
+.card-arrow { color: #bbb; }
+
+.new-deck-form, .new-card-form {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.new-deck-form input, .new-card-form input { flex: 1; }
+
+.flashcard {
+  display: block;
+  width: 100%;
+  min-height: 200px;
+  padding: 2rem;
+  font-size: 2rem;
+  font-weight: 600;
+  text-align: center;
+  background: white;
+  border: 1px solid #e0e0e6;
+  border-radius: 12px;
+  cursor: pointer;
+  position: relative;
+  margin: 1.5rem 0;
+  transition: background 0.2s;
+}
+
+.flashcard:hover { background: #fafafc; }
+
+.flashcard-face { display: none; }
+.flashcard:not(.flipped) .flashcard-front { display: block; }
+.flashcard.flipped .flashcard-back { display: block; color: #2a4; }
+
+.study-actions { display: flex; gap: 0.5rem; justify-content: center; }
+
+.study-done {
+  text-align: center;
+  padding: 2rem;
+  background: white;
+  border: 1px solid #e0e0e6;
+  border-radius: 12px;
+}
